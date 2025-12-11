@@ -1,0 +1,54 @@
+# 向量数据库
+law_db/
+
+# Python缓存
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+.Python
+
+# 虚拟环境
+venv/
+env/
+.venv/
+venv.bak/
+
+# IDE文件
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# 系统文件
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# 日志文件
+*.log
+logs/
+
+# 大型数据文件
+*.pdf
+*.PDF
+*.mp4
+*.avi
+*.zip
+*.rar
+
+# 模型文件（如果有的话）
+*.bin
+*.pth
+*.h5
+*.safetensors
+
+# 临时文件
+*.tmp
+*.temp
+
+# 配置文件（包含敏感信息）
+config.json
+secrets.py
+*.env
+.env.local

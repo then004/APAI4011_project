@@ -1,0 +1,5 @@
+Category: business_services
+Brand: hostinger.com
+Review: 
+Rating: 5
+Weighted Score: 4.0

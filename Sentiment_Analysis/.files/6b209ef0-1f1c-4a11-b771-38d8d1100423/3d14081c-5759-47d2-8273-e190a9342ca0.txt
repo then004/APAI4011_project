@@ -1,0 +1,5 @@
+Category: health_medical
+Brand: www.vitalitymedical.com
+Review: 
+Rating: 3
+Weighted Score: 3.0
