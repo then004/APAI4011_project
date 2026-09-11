@@ -48,3 +48,6 @@ chainlit run rag_chat_chainlit_new.py --port 8002 -w
 
 # last one
 chainlit run supply_chain_en.py --port 8003 -w
+<img width="623" height="424" alt="image" src="https://github.com/user-attachments/assets/6886b8da-af37-4aa6-8c94-67fcf84587bb" />
+<img width="624" height="428" alt="image" src="https://github.com/user-attachments/assets/2effd14e-83b8-4373-8fe2-cfc62e7bfbfc" />
+
